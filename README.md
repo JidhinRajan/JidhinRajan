@@ -2,7 +2,7 @@
 
 I’m based in Auckland. I volunteer in product management and operations at Oppia, an open source learning platform.
 
-My background is in electronics engineering and business analytics. I’ve used R for statistical modelling and forecasting, and HTML for interactive projects. My academic work gave me a foundation in Python and SQL.
+My background is in electronics engineering and business analytics. I’ve used R for statistical modelling and forecasting. My academic work gave me a foundation in Python and SQL.
 
 ## Open source work at Oppia
 
@@ -14,7 +14,7 @@ I reviewed the Android backlog and scored proposed changes on impact, confidence
 
 ## Selected projects
 
-- **[NZ Care Shift Simulator](https://github.com/JidhinRajan/adaptive-learning-simulator)**. Practise three decisions in the [live demo](https://jidhinrajan.github.io/adaptive-learning-simulator/) or try a full shift. The simulator uses your answers to suggest what to practise next.
+- **[NZ Care Shift Simulator](https://github.com/JidhinRajan/adaptive-learning-simulator)**. I used AI tools to build this prototype. Practise three decisions in the [live demo](https://jidhinrajan.github.io/adaptive-learning-simulator/) or try a full shift. The simulator uses your answers to suggest what to practise next.
 - **[LensAI](https://github.com/JidhinRajan/lensai)**. A React prototype for comparing AI API costs across teams. Use sample data to compare call volume with spend and check which team went over budget.
 - **[Financial crime in New Zealand](https://github.com/JidhinRajan/Financial-crime-in-nz#financial-crime-in-new-zealand)**. I used multiple regression, ARIMA and ARIMAX in R to examine financial crime in New Zealand. Higher unemployment was associated with more recorded financial crime, while higher disposable income was associated with less.
 - **[Heart attack risk classification](https://github.com/JidhinRajan/Financial-crime-in-nz#heart-attack-risk-classification)**. I compared six models in R using confusion matrices and precision-recall curves. I chose logistic regression for the assignment.
