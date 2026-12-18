@@ -17,9 +17,14 @@ I’m an engineering and business analytics graduate based in Auckland. At Amazo
 
 ## Currently exploring
 
-**Jewellery order handovers | Gathering requirements**
+**Order management in made-to-order jewellery**  
+*Independent project | Requirements gathering*
 
-Working as a security officer at a jewellery store made me curious about how a custom order moves from the showroom to the workshop. If a customer changes a detail, how does the workshop know which version to use? I’m gathering requirements for an independent project to explore that question. I haven’t started building a solution.
+Working in a luxury jewellery retail environment sparked my curiosity about what happens behind the scenes when a customer commissions a bespoke piece.
+
+How do sales, design and workshop teams stay aligned when specifications change? How could technology help reduce repeated work, communication gaps and production errors?
+
+I’m currently exploring these questions and gathering requirements to understand where process improvements or automation could add practical value.
 
 ## Experience
 
