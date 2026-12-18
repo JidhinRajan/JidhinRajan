@@ -1,0 +1,74 @@
+{
+  "as_of": "2026-12-18",
+  "sales_rows": 8,
+  "workshop_records": 7,
+  "clean_sales_rows": 2,
+  "sales_rows_for_review": 6,
+  "exception_records": 7,
+  "issue_counts": {
+    "duplicate_sales_order": 2,
+    "invalid_due_date": 1,
+    "missing_workshop_order": 1,
+    "orphan_workshop_order": 1,
+    "overdue_open_order": 1,
+    "quantity_mismatch": 1
+  },
+  "exceptions": [
+    {
+      "source": "sales",
+      "reference": 3,
+      "order_id": "ORD-102",
+      "issues": [
+        "overdue_open_order"
+      ]
+    },
+    {
+      "source": "sales",
+      "reference": 4,
+      "order_id": "ORD-103",
+      "issues": [
+        "missing_workshop_order"
+      ]
+    },
+    {
+      "source": "sales",
+      "reference": 5,
+      "order_id": "ORD-104",
+      "issues": [
+        "quantity_mismatch"
+      ]
+    },
+    {
+      "source": "sales",
+      "reference": 6,
+      "order_id": "ORD-105",
+      "issues": [
+        "duplicate_sales_order"
+      ]
+    },
+    {
+      "source": "sales",
+      "reference": 7,
+      "order_id": "ORD-105",
+      "issues": [
+        "duplicate_sales_order"
+      ]
+    },
+    {
+      "source": "sales",
+      "reference": 8,
+      "order_id": "ORD-106",
+      "issues": [
+        "invalid_due_date"
+      ]
+    },
+    {
+      "source": "workshop",
+      "reference": 7,
+      "order_id": "ORD-999",
+      "issues": [
+        "orphan_workshop_order"
+      ]
+    }
+  ]
+}
