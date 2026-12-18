@@ -16,7 +16,6 @@ I reviewed the Android backlog and scored proposed changes on impact, confidence
 
 - **[Financial crime in New Zealand](https://github.com/JidhinRajan/Financial-crime-in-nz#financial-crime-in-new-zealand)**. I used multiple regression, ARIMA and ARIMAX in R to study how recorded financial crime varied with economic conditions.
 - **[Heart attack risk classification](https://github.com/JidhinRajan/Financial-crime-in-nz#heart-attack-risk-classification)**. I compared six models in R using confusion matrices and precision-recall curves. I chose logistic regression for the assignment.
-- **Underwater Li-Fi communication**. My undergraduate engineering project explored how visible light can transmit data underwater.
 
 ## Tools and technologies
 
