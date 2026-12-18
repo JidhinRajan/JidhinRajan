@@ -14,6 +14,7 @@ I reviewed the Android backlog and scored proposed changes on impact, confidence
 
 ## Selected projects
 
+- **[NZ Care Shift Simulator](https://github.com/JidhinRajan/adaptive-learning-simulator)**. Practise three decisions in the [live demo](https://jidhinrajan.github.io/adaptive-learning-simulator/) or try a full shift. The simulator uses your answers to suggest what to practise next.
 - **[Financial crime in New Zealand](https://github.com/JidhinRajan/Financial-crime-in-nz#financial-crime-in-new-zealand)**. I used multiple regression, ARIMA and ARIMAX in R to study how recorded financial crime varied with economic conditions.
 - **[Heart attack risk classification](https://github.com/JidhinRajan/Financial-crime-in-nz#heart-attack-risk-classification)**. I compared six models in R using confusion matrices and precision-recall curves. I chose logistic regression for the assignment.
 
