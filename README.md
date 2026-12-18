@@ -12,10 +12,6 @@ To identify which Android improvements could make the biggest difference for lea
 
 [Web bug report](https://github.com/oppia/oppia/issues/27640) · [Android feature request](https://github.com/oppia/oppia-android/issues/6527)
 
-## A study tool for a friend
-
-I started with narrated videos to help a friend revise. After trying quizzes and short scenarios, I built interactive HTML pages where they could practise making decisions in the browser. I used AI tools to draft the material and prototype the pages, then changed the format based on what my friend found useful.
-
 ## Projects in R
 
 - [Financial crime in New Zealand](https://github.com/JidhinRajan/Financial-crime-in-nz#financial-crime-in-new-zealand). I used regression and time series models to explore how recorded financial crime varied with economic conditions.
