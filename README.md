@@ -23,7 +23,7 @@ I reviewed the Android backlog and scored proposed changes on impact, confidence
 
 | Area | Tools and methods |
 | --- | --- |
-| Languages | R and HTML, with academic experience in Python and SQL |
+| Languages | R, with academic experience in Python and SQL |
 | Analytics | Excel, Power BI (coursework), statistical modelling and forecasting |
 | Systems | API and integration troubleshooting, manual feature testing and release dry runs |
 | Prototyping | GitHub, AI-assisted prototyping |
