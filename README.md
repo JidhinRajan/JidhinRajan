@@ -1,51 +1,50 @@
 # Jidhin Rajan
 
-**Engineering · Business Analytics · Product Management & Operations · Digital Transformation**
+**Engineering | Business Analytics | Product Management & Operations | Process Improvement**
 
 Auckland, New Zealand | [LinkedIn](https://www.linkedin.com/in/jidhin-rajan-2b6850212/)
 
-I work at the intersection of technology, business operations and product. My background combines an electronics and communication engineering degree, a Master of Applied Business (Business Analytics), experience improving digital business processes and open-source product work. I'm interested in identifying operational problems, building practical solutions and measuring whether they make work easier, faster and more reliable.
+I work at the intersection of technology, business operations and product. My background combines a Bachelor of Engineering, a Master of Applied Business (Business Analytics), experience investigating systems and process problems, and open-source product work. I'm interested in practical automation, connecting systems and measuring whether solutions make work easier, faster and more reliable.
 
 ## Selected work
 
 | Project | Problem and approach | Evidence |
 | --- | --- | --- |
-| **Order-to-workshop reconciliation** | A portfolio demo of automating a manual cross-system reconciliation: validate inputs, match sales and production records, identify exceptions and produce a review report. | [Runnable Python demo, sample data, tests and implementation notes](automation-demo/) |
-| **Economic indicators and financial crime in New Zealand** | Master's research using quantitative modelling and forecasting on data from 2000–2023 to investigate relationships between macroeconomic indicators and financial crime. | [R research repository](https://github.com/JidhinRajan/Financial-crime-in-nz) |
-| **Open-source product operations — Oppia** | Contribute to a live education product through requirements review, evidence-based prioritisation, stakeholder coordination and product delivery follow-up. | [Oppia open-source project](https://github.com/oppia/oppia) |
-| **Underwater Li-Fi** | Undergraduate engineering project exploring optical wireless communication in an underwater setting. | University engineering project; source not published here. |
+| **Order-to-workshop reconciliation** | A Python portfolio demo that validates sales and workshop order data, matches records across systems, identifies exceptions and produces a review report. | [Runnable demo, synthetic sample data, tests and implementation notes](https://github.com/JidhinRajan/JidhinRajan/tree/main/automation-demo) |
+| **Economic indicators and financial crime in New Zealand** | Master's research using R, regression and time-series modelling to investigate relationships between economic indicators and financial crime. | [Original R research scripts](https://github.com/JidhinRajan/Financial-crime-in-nz) |
+| **Open-source product operations at Oppia** | Support release readiness, review critical user journeys and prioritise improvements on a live open-source learning platform. | [Example of a defect I identified and reported during a release dry run](https://github.com/oppia/oppia/issues/27640) |
+| **Underwater Li-Fi** | Undergraduate Electronics and Communication Engineering project exploring optical wireless communication underwater. | University engineering project; source not published here. |
 
-*The reconciliation demo was prepared using AI-assisted development (ChatGPT/Codex) as a portfolio learning scaffold. It uses synthetic data, is independently runnable, and is not a deployed commercial system. It is distinct from my prior professional and academic work.*
+*The reconciliation demo was built with ChatGPT/Codex as an AI-assisted learning project. It uses synthetic data, is runnable locally and is not a deployed commercial system.*
 
 ## Experience
 
-- **Oppia — Product Management & Product Operations (volunteer):** Review product requirements and their supporting evidence, identify gaps and risks, help prioritise initiatives, and coordinate with product and technical contributors on a live open-source platform.
-- **Amazon — Seller Partner Support:** Investigated operational issues, resolved complex seller cases, performed root-cause analysis, coordinated escalations and contributed to process improvement.
-- **Digital Transformation Consulting (freelance):** Analysed e-commerce business problems, digital performance and improvement opportunities using analytics and customer-focused recommendations.
-- **Luxury retail operations:** Current frontline security experience in Auckland luxury retail provides firsthand exposure to customer-facing operations, operational standards and cross-team communication.
+- **Oppia Foundation | Product Operations Lead and Product Manager (volunteer), 2026 to present:** Support Serial Chapters release readiness through dry runs, defect reporting and coordination with QA and engineering. Prioritise Android improvements using ICE scoring, contribute to product requirements and review critical user journeys and edge cases. Created a weekly product operations updates tracker.
+- **Amazon | Seller Partner Support Associate (L3), 2022 to 2023:** Investigated API and integration errors, failed disbursements, and transaction and inventory discrepancies. Reproduced bugs, escalated findings and worked with owning teams to improve a recurring refund process used by associates.
+- **Independent e-commerce consultant | UK and US clients, 2019 to 2022:** Gathered client requirements, set up WordPress and Shopify stores and payment gateways, conducted A/B tests and used Google Analytics to assess performance. A client reported approximately 15% higher monthly sales following a recommended checkout change.
+- **Allied Security | Security Officer, Auckland, 2024 to present:** Based at a luxury jewellery retail site, working in frontline security and communicating with site staff.
 
 ## Technical and business capabilities
 
-| Area | Tools and approaches |
+| Area | Skills and experience |
 | --- | --- |
-| **Engineering and analytical tools** | Python, R, SQL, Excel; statistical modelling, forecasting and structured analysis |
-| **Data and business intelligence** | Power BI, Tableau, data preparation, dashboards and performance measurement |
-| **Product and process improvement** | Problem framing, workflow analysis, requirements review, prioritisation, cross-functional coordination, root-cause analysis |
-| **Automation and systems development** | AI-assisted prototyping, validation, exception handling, local API integration and automated tests in the portfolio demo |
-| **Growing technical interests** | Production API integration, sustainable automation, secure deployment, monitoring and AI-enabled workflows |
+| **Strong** | Excel (XLOOKUP, pivot tables), requirements gathering, testing and defect reporting, process improvement, stakeholder communication |
+| **Working knowledge** | R (postgraduate research and modelling), HTML |
+| **Foundational** | Python, SQL (joins, creating and changing tables) |
+| **Academic exposure** | Power BI; C and C++ coursework |
+| **AI-assisted development** | ChatGPT/Codex for the reconciliation demo, including input validation, exception handling, a local mock HTTP integration and unit tests; AI-assisted interactive HTML learning tool |
+| **Areas I'm developing** | Software engineering, API integrations, secure deployment and sustainable business automation |
 
 ## How I approach problems
 
-1. **Understand the people and process** — speak with the people doing the work and clarify the real problem.
-2. **Evaluate and prioritise** — compare business impact, effort, risk and time to value.
-3. **Prototype and test** — start small, validate assumptions, verify edge cases and gather feedback.
-4. **Implement responsibly** — document the solution, plan access and maintenance, support adoption.
-5. **Measure and improve** — compare results to the baseline and iterate.
+1. **Understand the people and process:** Speak with the people doing the work and clarify the problem.
+2. **Evaluate and prioritise:** Compare business impact, effort, risk and time to value.
+3. **Prototype and test:** Start small, validate assumptions, verify edge cases and gather feedback.
+4. **Implement responsibly:** Document the solution, plan access and maintenance, and support adoption.
+5. **Measure and improve:** Compare results with the baseline and iterate.
 
 ## Education
 
-- Master of Applied Business (Business Analytics) — Unitec, Auckland
-- Postgraduate Diploma in Applied Business — Unitec, Auckland
-- Bachelor of Technology (Electronics & Communication Engineering) — REVA University
-
-I welcome opportunities where engineering, analytical thinking, product delivery and business process improvement come together.
+- Master of Applied Business (Business Analytics), Unitec, Auckland (2024 to 2025)
+- Postgraduate Diploma in Applied Business, Unitec, Auckland (2023 to 2024)
+- Bachelor of Engineering (Electronics and Communication Engineering), REVA University (2015 to 2019)
