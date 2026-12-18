@@ -6,15 +6,26 @@ My background is in electronics engineering and business analytics. I’ve used 
 
 ## Open source work at Oppia
 
-I help coordinate the Serial Chapters launch with QA and engineering. During dry runs, I test key user journeys and edge cases, reproduce bugs and track them through to release.
+As Product Operations Lead and Product Manager, I review feature requirements with the web and Android teams. For the Serial Chapters launch, I coordinate dry runs with QA and engineering, test user journeys and edge cases, and document how to reproduce defects.
 
-To identify which Android improvements could make the biggest difference for learners, I reviewed existing issues and scored backlog items using ICE (impact, confidence and ease of implementation). I used those scores to recommend what to tackle first.
+I reviewed the Android backlog and scored proposed changes on impact, confidence and ease of implementation (ICE) to recommend which improvements to prioritise for learners.
 
 [Web bug report](https://github.com/oppia/oppia/issues/27640) · [Android feature request](https://github.com/oppia/oppia-android/issues/6527)
 
-## Projects in R
+## Selected projects
 
-- [Financial crime in New Zealand](https://github.com/JidhinRajan/Financial-crime-in-nz#financial-crime-in-new-zealand). I used regression and time series models to explore how recorded financial crime varied with economic conditions.
-- [Heart attack risk classification](https://github.com/JidhinRajan/Financial-crime-in-nz#heart-attack-risk-classification). I compared six models and chose logistic regression. Looking back, I’d pay closer attention to how many higher risk cases each model missed.
+- **[Financial crime in New Zealand](https://github.com/JidhinRajan/Financial-crime-in-nz#financial-crime-in-new-zealand)**. I used multiple regression, ARIMA and ARIMAX in R to study how recorded financial crime varied with economic conditions.
+- **[Heart attack risk classification](https://github.com/JidhinRajan/Financial-crime-in-nz#heart-attack-risk-classification)**. I compared six models in R using confusion matrices and precision-recall curves. I chose logistic regression for the assignment.
+- **Underwater Li-Fi communication**. My undergraduate engineering project explored how visible light can transmit data underwater.
+
+## Tools and technologies
+
+| Area | Tools and methods |
+| --- | --- |
+| Languages | R and HTML, with coursework in Python and SQL |
+| Analytics | Excel, Power BI (coursework), statistical modelling and forecasting |
+| Systems | API and integration troubleshooting, software testing |
+| Development | GitHub, AI-assisted prototyping |
+| Product | Requirements gathering, release readiness, ICE scoring |
 
 [LinkedIn](https://www.linkedin.com/in/jidhin-rajan-2b6850212/)
