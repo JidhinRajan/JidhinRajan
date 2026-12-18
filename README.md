@@ -10,7 +10,7 @@ I’m an engineering and business analytics graduate based in Auckland. At Amazo
 
 | Project | Problem and approach | Evidence |
 | --- | --- | --- |
-| **Release readiness at Oppia** | During a Serial Chapters dry run, I found story editor controls that did not respond. I documented the steps to reproduce the issue, the expected behaviour and the impact on authors. | [Read my defect report](https://github.com/oppia/oppia/issues/27640) |
+| **Serial Chapters release readiness at Oppia** | I help prepare the Serial Chapters feature for release by reviewing key user journeys and edge cases, taking part in launch dry runs and tracking defects with QA and engineering. | [One example from a dry run](https://github.com/oppia/oppia/issues/27640) was a set of unresponsive story editor buttons. |
 | **Financial crime in New Zealand** | For my master’s research, I used regression and time-series modelling in R to examine how economic indicators varied with recorded financial crime. | [Methods, findings and R script](https://github.com/JidhinRajan/Financial-crime-in-nz#financial-crime-in-new-zealand) |
 | **Heart attack risk classification** | I explored six classification models in R for an insurance coursework project. The review examines how class imbalance and reporting errors affect model selection. | [Model comparison and limitations](https://github.com/JidhinRajan/Financial-crime-in-nz#heart-attack-risk-classification) |
 | **Underwater Li-Fi** | Undergraduate Electronics and Communication Engineering project exploring optical wireless communication underwater. | University engineering project; source not published here. |
