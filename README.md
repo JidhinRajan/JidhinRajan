@@ -1,18 +1,19 @@
 # Jidhin Rajan
 
-**Engineering | Business Analytics | Product Management & Operations | Process Improvement**
+**Product operations | Systems and automation | Business analytics**
 
 Auckland, New Zealand | [LinkedIn](https://www.linkedin.com/in/jidhin-rajan-2b6850212/)
 
-I work at the intersection of technology, business operations and product. My background combines a Bachelor of Engineering, a Master of Applied Business (Business Analytics), experience investigating systems and process problems, and open-source product work. I'm interested in practical automation, connecting systems and measuring whether solutions make work easier, faster and more reliable.
+I’m an engineering and business analytics graduate based in Auckland. At Amazon, I investigated integration errors and helped improve a refund process. Today I volunteer with Oppia’s product team, where I help test releases and prioritise improvements. I’m learning to build tools that catch errors when work passes between teams.
 
 ## Selected work
 
 | Project | Problem and approach | Evidence |
 | --- | --- | --- |
-| **Order-to-workshop reconciliation** | A Python portfolio demo that validates sales and workshop order data, matches records across systems, identifies exceptions and produces a review report. | [Runnable demo, synthetic sample data, tests and implementation notes](https://github.com/JidhinRajan/JidhinRajan/tree/main/automation-demo) |
-| **Economic indicators and financial crime in New Zealand** | Master's research using R, regression and time-series modelling to investigate relationships between economic indicators and financial crime. | [Original R research scripts](https://github.com/JidhinRajan/Financial-crime-in-nz) |
-| **Open-source product operations at Oppia** | Support release readiness, review critical user journeys and prioritise improvements on a live open-source learning platform. | [Example of a defect I identified and reported during a release dry run](https://github.com/oppia/oppia/issues/27640) |
+| **Order-to-workshop reconciliation** | What happens when a sales order is missing from the workshop list? This Python demo compares two sets of records and flags missing, duplicate, mismatched and overdue orders for review. | [Run the demo and tests](https://github.com/JidhinRajan/JidhinRajan/tree/main/automation-demo) |
+| **Release readiness at Oppia** | During a Serial Chapters dry run, I found story editor controls that did not respond. I documented the steps to reproduce the issue, the expected behaviour and the impact on authors. | [Read my defect report](https://github.com/oppia/oppia/issues/27640) |
+| **Financial crime in New Zealand** | For my master’s research, I used regression and time-series modelling in R to examine how economic indicators varied with recorded financial crime. | [Methods, findings and R script](https://github.com/JidhinRajan/Financial-crime-in-nz#financial-crime-in-new-zealand) |
+| **Heart attack risk classification** | I explored six classification models in R for an insurance coursework project. The review examines how class imbalance and reporting errors affect model selection. | [Model comparison and limitations](https://github.com/JidhinRajan/Financial-crime-in-nz#heart-attack-risk-classification) |
 | **Underwater Li-Fi** | Undergraduate Electronics and Communication Engineering project exploring optical wireless communication underwater. | University engineering project; source not published here. |
 
 *The reconciliation demo was built with ChatGPT/Codex as an AI-assisted learning project. It uses synthetic data, is runnable locally and is not a deployed commercial system.*
