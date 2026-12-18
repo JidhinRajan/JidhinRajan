@@ -1,9 +1,0 @@
-[
-  {"order_id": "ORD-101", "quantity": 1, "status": "in_progress"},
-  {"order_id": "ORD-102", "quantity": 2, "status": "queued"},
-  {"order_id": "ORD-104", "quantity": 2, "status": "quality_check"},
-  {"order_id": "ORD-105", "quantity": 1, "status": "queued"},
-  {"order_id": "ORD-106", "quantity": 1, "status": "queued"},
-  {"order_id": "ORD-107", "quantity": 1, "status": "complete"},
-  {"order_id": "ORD-999", "quantity": 1, "status": "queued"}
-]
